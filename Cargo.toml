@@ -1,0 +1,18 @@
+[package]
+name = "logkit-macros"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+proc-macro = true
+
+[dependencies]
+syn = { version = "2", features = ["full", "visit-mut"] }
+quote = "1"
+proc-macro2 = "1"
+tracing = "0.1"
+
+[dev-dependencies]
+logkit-macros = { path = "." }
+anyhow = "1.0.100"
+tracing-subscriber = "0.3.20"
