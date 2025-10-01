@@ -1,6 +1,6 @@
 # logkit-macro
 
-`logkit-macros` is a **proc-macro attribute** that automatically expands `?` operators in functions and logs errors individually in Rust.
+`logkit-macros` is a **proc-macro attribute** that automatically expands `?` operators in functions and logs errors individually in Rust.  
 `logkit-macros` は Rust で関数内の `?` 演算子を自動的に展開し、エラー時に個別にログ出力する **属性マクロ (proc-macro)** です。  
 
 ## 📦 Features
